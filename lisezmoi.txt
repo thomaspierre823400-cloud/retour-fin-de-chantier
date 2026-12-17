@@ -1,0 +1,11 @@
+FIN DE CHANTIER - application installable
+
+1. Mettez ces fichiers en ligne (gratuit), tous dans le meme dossier :
+   - Netlify Drop : sur un ordinateur, allez sur app.netlify.com/drop et glissez le dossier decompresse.
+   - ou GitHub Pages / Cloudflare Pages.
+   L'adresse doit commencer par https://.
+2. Sur le telephone, ouvrez l'adresse :
+   - Android (Chrome) : menu (3 points) > Installer l'application.
+   - iPhone (Safari) : Partager > Sur l'ecran d'accueil.
+3. Apres la premiere ouverture, l'application fonctionne sans connexion.
+   Le brouillon reste sur le telephone.
